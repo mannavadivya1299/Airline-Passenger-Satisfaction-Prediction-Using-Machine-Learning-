@@ -213,7 +213,7 @@ if page == "🏠 Dashboard":
 
 # ---------------- PREDICTION PAGE ----------------
 
-elif page == "🔍 Satisfaction Prediction":
+elif page == "🔍 Predict Satisfaction":
 
     st.markdown(
         '<div class="main-title">Passenger Satisfaction Analysis</div>',
