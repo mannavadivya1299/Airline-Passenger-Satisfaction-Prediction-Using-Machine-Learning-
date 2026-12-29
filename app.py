@@ -32,89 +32,232 @@ threshold = saved_artifact["threshold"]
 
 # ---------------- CUSTOM CSS ----------------
 
+
 st.markdown("""
 <style>
-.stApp {
-    background: linear-gradient(135deg, #17152E, #29234A);
-    color: #F8FAFC;
+
+/* Dashboard Header */
+.dashboard-header {
+    background: linear-gradient(120deg, #14283F, #183C56, #12616D);
+    padding: 35px;
+    border-radius: 18px;
+    border: 1px solid #28758A;
+    margin-bottom: 20px;
 }
 
-[data-testid="stSidebar"] {
-    background: linear-gradient(180deg, #302858, #1B1938);
-}
-
-[data-testid="stSidebar"] p,
-[data-testid="stSidebar"] label,
-[data-testid="stSidebar"] span {
-    color: #E9E3FF !important;
-}
-
-[data-testid="stSidebar"] h2,
-[data-testid="stSidebar"] h3 {
-    color: #C4B5FD !important;
-}
-
-.main-title {
-    color: #FFFFFF;
-    font-size: 38px;
-    font-weight: 800;
-}
-
-.subtitle {
-    color: #C4B5FD;
-    font-size: 16px;
-}
-
-.section-title {
-    color: #C4B5FD !important;
-    font-size: 22px;
-    font-weight: 700;
-    margin-top: 15px;
-    padding: 10px 0;
-    border-bottom: 1px solid #65549A;
-}
-
-.stApp label {
-    color: #E9E3FF !important;
-    font-weight: 600 !important;
-}
-
-.stNumberInput input {
-    background-color: #302858 !important;
-    color: white !important;
-}
-
-.stSelectbox div[data-baseweb="select"] {
-    background-color: #302858 !important;
-}
-
-.stButton button,
-.stFormSubmitButton button {
-    background: linear-gradient(90deg, #7C3AED, #A78BFA);
-    color: white !important;
-    border-radius: 10px;
+.header-tag {
+    color: #51E3D1;
+    font-size: 12px;
+    letter-spacing: 3px;
     font-weight: bold;
 }
 
-div[data-testid="stMetric"] {
-    background: linear-gradient(135deg, #302858, #40346B);
-    padding: 20px;
-    border-radius: 14px;
-    border: 1px solid #65549A;
+.dashboard-header h1 {
+    color: #FFFFFF !important;
+    font-size: 35px;
+    font-weight: 800;
+    margin: 12px 0;
 }
 
-div[data-testid="stMetricValue"] {
-    color: #C4B5FD !important;
+.dashboard-header p {
+    color: #B8D4E3;
+    font-size: 15px;
 }
 
-div[data-testid="stForm"] {
-    background: #211E40;
+/* KPI Cards */
+.kpi-card {
     padding: 22px;
-    border-radius: 15px;
-    border: 1px solid #65549A;
+    border-radius: 16px;
+    min-height: 165px;
+    transition: 0.3s ease;
 }
+
+.kpi-card:hover {
+    transform: translateY(-5px);
+}
+
+.kpi-card p {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    color: #C2D4E2;
+}
+
+.kpi-card h2 {
+    color: #FFFFFF !important;
+    font-size: 27px;
+    margin: 8px 0;
+}
+
+.kpi-card span {
+    color: #B8CBD9;
+    font-size: 12px;
+}
+
+.kpi-icon {
+    font-size: 25px;
+    color: #FFFFFF;
+    margin-bottom: 8px;
+}
+
+.cyan {
+    background: linear-gradient(135deg, #13556B, #087F91);
+    border: 1px solid #35B6C8;
+}
+
+.purple {
+    background: linear-gradient(135deg, #42366C, #6550A2);
+    border: 1px solid #9986D4;
+}
+
+.orange {
+    background: linear-gradient(135deg, #70452E, #A75E37);
+    border: 1px solid #D58C61;
+}
+
+/* Welcome Card */
+.welcome-card {
+    background: linear-gradient(135deg, #192D46, #203D58);
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #365C78;
+    min-height: 310px;
+}
+
+.welcome-label {
+    color: #51E3D1;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.welcome-card h2 {
+    color: #FFFFFF !important;
+    font-size: 25px;
+}
+
+.welcome-card p,
+.welcome-card li {
+    color: #C7D8E7;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.welcome-card h4 {
+    color: #51E3D1 !important;
+}
+
+/* Model Card */
+.model-card {
+    background: linear-gradient(145deg, #253452, #342D58);
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #655D94;
+    min-height: 310px;
+    text-align: center;
+}
+
+.model-icon {
+    color: #C6B5FF;
+    font-size: 38px;
+}
+
+.model-card p {
+    color: #C4C4E3;
+    font-size: 13px;
+}
+
+.model-card h2 {
+    color: #D6C8FF !important;
+    font-size: 32px;
+}
+
+.model-card h4 {
+    color: #FFFFFF !important;
+}
+
+.model-line {
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #A997F5, transparent);
+    margin: 15px 0;
+}
+
+.model-status {
+    color: #62E5BD;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Distribution Heading */
+.distribution-heading {
+    padding: 12px 0;
+}
+
+.distribution-heading span {
+    color: #51E3D1;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.distribution-heading h2 {
+    color: #FFFFFF !important;
+    font-size: 24px;
+}
+
+.distribution-heading p {
+    color: #B8C9DC;
+    font-size: 14px;
+}
+
+/* Distribution Cards */
+.distribution-card {
+    padding: 20px;
+    border-radius: 15px;
+    margin: 5px 0;
+}
+
+.distribution-card p {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.distribution-card h2 {
+    font-size: 28px;
+    margin: 8px 0;
+}
+
+.distribution-card span {
+    font-size: 13px;
+}
+
+.dissatisfied {
+    background: linear-gradient(135deg, #563B3F, #71474B);
+    border: 1px solid #B97878;
+}
+
+.dissatisfied p,
+.dissatisfied h2,
+.dissatisfied span {
+    color: #FFD5D5 !important;
+}
+
+.satisfied {
+    background: linear-gradient(135deg, #174C45, #216C5C);
+    border: 1px solid #49B89A;
+}
+
+.satisfied p,
+.satisfied h2,
+.satisfied span {
+    color: #A9F5D8 !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
+
 
 # ---------------- SIDEBAR ----------------
 
