@@ -34,90 +34,87 @@ threshold = saved_artifact["threshold"]
 
 st.markdown("""
 <style>
-
 .stApp {
-    background: linear-gradient(135deg, #0b1220, #152944);
-    color: #f1f5f9;
+    background: linear-gradient(135deg, #17152E, #29234A);
+    color: #F8FAFC;
 }
 
 [data-testid="stSidebar"] {
-    background: linear-gradient(180deg, #172b46, #0d1b30);
+    background: linear-gradient(180deg, #302858, #1B1938);
 }
 
 [data-testid="stSidebar"] p,
 [data-testid="stSidebar"] label,
 [data-testid="stSidebar"] span {
-    color: #e2e8f0 !important;
+    color: #E9E3FF !important;
 }
 
 [data-testid="stSidebar"] h2,
 [data-testid="stSidebar"] h3 {
-    color: #38d9c0 !important;
+    color: #C4B5FD !important;
 }
 
 .main-title {
+    color: #FFFFFF;
     font-size: 38px;
     font-weight: 800;
-    color: #ffffff;
 }
 
 .subtitle {
-    color: #b8c9df;
+    color: #C4B5FD;
     font-size: 16px;
 }
 
 .section-title {
-    color: #38d9c0 !important;
+    color: #C4B5FD !important;
     font-size: 22px;
     font-weight: 700;
     margin-top: 15px;
     padding: 10px 0;
-    border-bottom: 1px solid #365675;
+    border-bottom: 1px solid #65549A;
 }
 
 .stApp label {
-    color: #e2e8f0 !important;
+    color: #E9E3FF !important;
     font-weight: 600 !important;
 }
 
 .stNumberInput input {
-    background-color: #263b56 !important;
-    color: #ffffff !important;
+    background-color: #302858 !important;
+    color: white !important;
 }
 
 .stSelectbox div[data-baseweb="select"] {
-    background-color: #263b56 !important;
+    background-color: #302858 !important;
 }
 
 .stButton button,
 .stFormSubmitButton button {
-    background: linear-gradient(90deg, #087f8c, #14b8a6);
-    color: #ffffff !important;
+    background: linear-gradient(90deg, #7C3AED, #A78BFA);
+    color: white !important;
     border-radius: 10px;
     font-weight: bold;
 }
 
 div[data-testid="stMetric"] {
-    background: linear-gradient(135deg, #172d49, #203c5b);
+    background: linear-gradient(135deg, #302858, #40346B);
     padding: 20px;
     border-radius: 14px;
-    border: 1px solid #3b5879;
+    border: 1px solid #65549A;
 }
 
 div[data-testid="stMetricValue"] {
-    color: #38d9c0 !important;
+    color: #C4B5FD !important;
 }
 
 div[data-testid="stForm"] {
-    background: #142943;
+    background: #211E40;
     padding: 22px;
     border-radius: 15px;
-    border: 1px solid #365675;
+    border: 1px solid #65549A;
 }
-
 </style>
 """, unsafe_allow_html=True)
-
 
 # ---------------- SIDEBAR ----------------
 
