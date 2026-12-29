@@ -32,189 +32,142 @@ threshold = saved_artifact["threshold"]
 
 # ---------------- CUSTOM CSS ----------------
 
-
-# ---------------- BRIGHT AVIATION CSS ----------------
-
 st.markdown("""
 <style>
 
-/* MAIN BACKGROUND */
 .stApp {
-    background: linear-gradient(135deg, #f0f8ff, #f8f4ff);
-    color: #24324b;
+    background-color: #f4f7fb;
+    color: #1e293b;
 }
 
 .block-container {
-    max-width: 1450px;
+    max-width: 1400px;
     padding-top: 2rem;
-    padding-bottom: 3rem;
 }
 
-/* SIDEBAR */
+/* Sidebar */
 section[data-testid="stSidebar"] {
-    background: linear-gradient(180deg, #1769aa, #5744b8);
+    background-color: #102a43;
 }
 
 section[data-testid="stSidebar"] * {
-    color: white !important;
+    color: #ffffff !important;
 }
 
-/* MAIN HEADING */
-.bright-title {
-    color: #173b70;
-    font-size: 36px;
+/* Headings */
+.dash-title {
+    font-size: 34px;
     font-weight: 800;
-    letter-spacing: 0.3px;
+    color: #12304a;
 }
 
-.bright-subtitle {
-    color: #7184a4;
+.dash-subtitle {
     font-size: 15px;
+    color: #718096;
     margin-bottom: 25px;
 }
 
-/* HERO CARD */
-.bright-hero {
-    background: linear-gradient(110deg, #168de2, #6556d9);
-    border-radius: 20px;
-    padding: 32px;
-    margin: 22px 0;
-    box-shadow: 0 8px 25px rgba(67, 91, 190, 0.18);
-}
-
-.bright-hero h2 {
+/* Hero */
+.hero {
+    background: linear-gradient(110deg, #123b5d, #1976a5);
+    padding: 30px;
+    border-radius: 15px;
     color: white;
-    font-size: 30px;
-    font-weight: 800;
+    margin: 20px 0;
 }
 
-.bright-hero p {
-    color: #eef7ff;
-    font-size: 15px;
-    line-height: 1.8;
+.hero h2 {
+    color: white;
+    font-size: 27px;
 }
 
-/* KPI CARDS */
-.bright-kpi {
+.hero p {
+    color: #e3f2fd;
+    line-height: 1.7;
+}
+
+/* KPI */
+.kpi {
     background: white;
-    border-radius: 17px;
-    padding: 23px;
-    border: 1px solid #e1eaff;
-    box-shadow: 0 5px 18px rgba(64, 99, 160, 0.10);
-    min-height: 135px;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #e3eaf2;
+    box-shadow: 0 3px 12px rgba(20,50,80,0.05);
 }
 
-.bright-kpi-label {
-    color: #7a8ba8;
+.kpi-label {
+    color: #718096;
     font-size: 13px;
-    font-weight: 700;
 }
 
-.bright-kpi-value {
-    color: #2678d5;
-    font-size: 29px;
+.kpi-value {
+    color: #1676a8;
+    font-size: 28px;
     font-weight: 800;
-    margin-top: 12px;
+    margin-top: 10px;
 }
 
-/* CONTENT CARDS */
-.bright-card {
+/* Information cards */
+.info-card {
     background: white;
-    border-radius: 17px;
-    padding: 25px;
-    border: 1px solid #e5e9ff;
-    box-shadow: 0 5px 18px rgba(64, 99, 160, 0.08);
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #e3eaf2;
     min-height: 190px;
     margin-top: 20px;
 }
 
-.bright-card h3 {
-    color: #5548bd;
-    font-size: 20px;
-    font-weight: 750;
+.info-card h3 {
+    color: #1676a8;
+    font-size: 19px;
 }
 
-.bright-card p {
-    color: #65738b;
-    font-size: 14px;
+.info-card p {
+    color: #64748b;
     line-height: 1.8;
+    font-size: 14px;
 }
 
-/* SECTION HEADINGS */
-.bright-section {
-    color: #244d86;
-    font-size: 23px;
-    font-weight: 800;
-    margin-top: 28px;
-    margin-bottom: 10px;
+/* Section */
+.section-heading {
+    color: #12304a;
+    font-size: 22px;
+    font-weight: 700;
+    margin: 25px 0 12px;
 }
 
-/* METRICS */
+/* Footer */
+.dash-footer {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 12px;
+    padding: 25px;
+}
+
+/* Metrics */
 div[data-testid="stMetric"] {
     background: white;
-    border: 1px solid #e2eaff;
-    border-radius: 14px;
+    border: 1px solid #e3eaf2;
+    border-radius: 12px;
     padding: 18px;
-    box-shadow: 0 4px 15px rgba(64, 99, 160, 0.08);
 }
 
 div[data-testid="stMetricValue"] {
-    color: #2678d5 !important;
+    color: #1676a8 !important;
 }
 
-/* INPUT FIELDS */
-.stNumberInput input {
-    background-color: white !important;
-    color: #24324b !important;
-}
-
-.stSelectbox div[data-baseweb="select"] {
-    background-color: white;
-}
-
-/* BUTTONS */
+/* Buttons */
 .stButton button,
 .stFormSubmitButton button {
-    background: linear-gradient(90deg, #2678d5, #6954d9);
-    color: white !important;
+    background: #1676a8;
+    color: white;
+    border-radius: 8px;
     border: none;
-    border-radius: 9px;
-    font-weight: 700;
-    padding: 10px 18px;
-}
-
-.stButton button:hover,
-.stFormSubmitButton button:hover {
-    box-shadow: 0 5px 15px rgba(85, 80, 200, 0.3);
-}
-
-/* FORMS */
-div[data-testid="stForm"] {
-    background: white;
-    border: 1px solid #e3eaff;
-    border-radius: 15px;
-    padding: 22px;
-}
-
-/* PREDICTION SECTION TITLES */
-.section-title {
-    color: #5548bd !important;
-    font-size: 22px;
-    font-weight: 750;
-    border-bottom: 1px solid #dce5ff;
-    padding: 10px 0;
-}
-
-/* FOOTER */
-.bright-footer {
-    text-align: center;
-    color: #91a0b8;
-    font-size: 12px;
-    padding: 30px;
 }
 
 </style>
 """, unsafe_allow_html=True)
+
 
 
 # ---------------- SIDEBAR ----------------
