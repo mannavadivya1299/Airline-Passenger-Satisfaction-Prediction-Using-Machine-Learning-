@@ -35,274 +35,140 @@ threshold = saved_artifact["threshold"]
 
 
 
-# ---------------- CUSTOM CSS: NEON FLIGHT ----------------
+
+# ---------------- CUSTOM CSS: MINIMAL AVIATION ----------------
 
 st.markdown("""
 <style>
 
-/* APP BACKGROUND */
 .stApp {
-    background: linear-gradient(135deg, #070d19, #0b1729, #101f35);
-    color: #eaf4ff;
+    background-color: #f4f7fb;
+    color: #1e293b;
 }
 
 .block-container {
-    max-width: 1450px;
+    max-width: 1400px;
     padding-top: 2rem;
-    padding-bottom: 3rem;
 }
 
-/* SIDEBAR */
+/* Sidebar */
 section[data-testid="stSidebar"] {
-    background: #081321;
-    border-right: 1px solid #163b56;
+    background-color: #102a43;
 }
 
-section[data-testid="stSidebar"] p,
-section[data-testid="stSidebar"] label,
-section[data-testid="stSidebar"] span {
-    color: #d7e8f7 !important;
-}
-
-section[data-testid="stSidebar"] h2,
-section[data-testid="stSidebar"] h3 {
-    color: #00e5ff !important;
-}
-
-/* GENERAL TITLES */
-.main-title {
-    font-size: 36px;
-    font-weight: 800;
-    color: #f4faff;
-    letter-spacing: 0.5px;
-}
-
-.subtitle {
-    color: #9bb5cf;
-    font-size: 15px;
-    margin-top: 8px;
-}
-
-/* DASHBOARD HERO */
-.nf-hero {
-    background: linear-gradient(115deg, #102c48, #101c32 65%, #12334c);
-    border: 1px solid #087e9c;
-    border-radius: 18px;
-    padding: 32px;
-    margin: 25px 0;
-    box-shadow: 0 0 25px rgba(0, 229, 255, 0.10);
-}
-
-.nf-tag {
-    color: #00e5ff;
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 3px;
-}
-
-.nf-hero h1 {
-    color: #ffffff;
-    font-size: 31px;
-    margin: 15px 0 10px 0;
-}
-
-.nf-hero p {
-    color: #b6cce0;
-    font-size: 15px;
-    line-height: 1.8;
-    margin-bottom: 0;
-}
-
-/* KPI CARDS */
-.nf-kpi {
-    background: linear-gradient(145deg, #122943, #0c1a2c);
-    border: 1px solid #1b526d;
-    border-radius: 15px;
-    padding: 22px;
-    min-height: 135px;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.20);
-}
-
-.nf-kpi-label {
-    color: #9bb5cf;
-    font-size: 13px;
-    font-weight: 600;
-}
-
-.nf-kpi-value {
-    color: #00e5ff;
-    font-size: 29px;
-    font-weight: 800;
-    margin-top: 12px;
-}
-
-.nf-kpi-caption {
-    color: #7794b1;
-    font-size: 11px;
-    margin-top: 5px;
-}
-
-/* INFORMATION CARDS */
-.nf-card {
-    background: #101f34;
-    border: 1px solid #1b455f;
-    border-radius: 16px;
-    padding: 24px;
-    min-height: 220px;
-    margin-top: 20px;
-}
-
-.nf-card h3 {
-    color: #00e5ff;
-    font-size: 19px;
-    margin-bottom: 15px;
-}
-
-.nf-card p,
-.nf-card li {
-    color: #b8cce0;
-    font-size: 14px;
-    line-height: 1.8;
-}
-
-.nf-model {
-    display: inline-block;
-    background: rgba(0,229,255,0.10);
-    border: 1px solid #087e9c;
-    color: #00e5ff;
-    border-radius: 20px;
-    padding: 7px 14px;
-    font-size: 12px;
-    font-weight: 700;
-}
-
-/* DISTRIBUTION CARD */
-.nf-distribution {
-    background: #101f34;
-    border: 1px solid #1b455f;
-    border-radius: 16px;
-    padding: 25px;
-    margin-top: 25px;
-}
-
-.nf-distribution h3 {
-    color: #00e5ff;
-    font-size: 21px;
-    margin-bottom: 8px;
-}
-
-.nf-distribution p {
-    color: #9bb5cf;
-    font-size: 13px;
-}
-
-.nf-bar-label {
-    display: flex;
-    justify-content: space-between;
-    color: #eaf4ff;
-    font-size: 13px;
-    font-weight: 600;
-    margin: 22px 0 9px;
-    gap: 10px;
-}
-
-.nf-bar-track {
-    width: 100%;
-    height: 13px;
-    background: #263a50;
-    border-radius: 20px;
-    overflow: hidden;
-}
-
-.nf-bar-neutral {
-    height: 100%;
-    background: linear-gradient(90deg, #007d9f, #00e5ff);
-    border-radius: 20px;
-}
-
-.nf-bar-satisfied {
-    height: 100%;
-    background: linear-gradient(90deg, #6554d9, #b18cff);
-    border-radius: 20px;
-}
-
-/* PREDICTION PAGE STYLING */
-.section-title {
-    color: #00e5ff !important;
-    font-size: 22px;
-    font-weight: 700;
-    margin-top: 15px;
-    padding: 10px 0;
-    border-bottom: 1px solid #1b526d;
-}
-
-.stApp label {
-    color: #e2eaf4 !important;
-    font-weight: 600 !important;
-}
-
-.stNumberInput input {
-    background-color: #172b43 !important;
+section[data-testid="stSidebar"] * {
     color: #ffffff !important;
 }
 
-.stSelectbox div[data-baseweb="select"] {
-    background-color: #172b43 !important;
+/* Headings */
+.dash-title {
+    font-size: 34px;
+    font-weight: 800;
+    color: #12304a;
 }
 
-.stButton button,
-.stFormSubmitButton button {
-    background: linear-gradient(90deg, #007d9f, #00cde8);
-    color: #061421 !important;
-    border-radius: 10px;
-    font-weight: bold;
-    border: none;
+.dash-subtitle {
+    font-size: 15px;
+    color: #718096;
+    margin-bottom: 25px;
 }
 
-.stButton button:hover,
-.stFormSubmitButton button:hover {
-    box-shadow: 0 0 15px rgba(0,229,255,0.35);
+/* Hero */
+.hero {
+    background: linear-gradient(110deg, #123b5d, #1976a5);
+    padding: 30px;
+    border-radius: 15px;
+    color: white;
+    margin: 20px 0;
 }
 
+.hero h2 {
+    color: white;
+    font-size: 27px;
+}
+
+.hero p {
+    color: #e3f2fd;
+    line-height: 1.7;
+}
+
+/* KPI */
+.kpi {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #e3eaf2;
+    box-shadow: 0 3px 12px rgba(20,50,80,0.05);
+}
+
+.kpi-label {
+    color: #718096;
+    font-size: 13px;
+}
+
+.kpi-value {
+    color: #1676a8;
+    font-size: 28px;
+    font-weight: 800;
+    margin-top: 10px;
+}
+
+/* Information cards */
+.info-card {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #e3eaf2;
+    min-height: 190px;
+    margin-top: 20px;
+}
+
+.info-card h3 {
+    color: #1676a8;
+    font-size: 19px;
+}
+
+.info-card p {
+    color: #64748b;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* Section */
+.section-heading {
+    color: #12304a;
+    font-size: 22px;
+    font-weight: 700;
+    margin: 25px 0 12px;
+}
+
+/* Footer */
+.dash-footer {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 12px;
+    padding: 25px;
+}
+
+/* Metrics */
 div[data-testid="stMetric"] {
-    background: #122943;
+    background: white;
+    border: 1px solid #e3eaf2;
+    border-radius: 12px;
     padding: 18px;
-    border-radius: 14px;
-    border: 1px solid #1b526d;
 }
 
 div[data-testid="stMetricValue"] {
-    color: #00e5ff !important;
+    color: #1676a8 !important;
 }
 
-div[data-testid="stForm"] {
-    background: #101f34;
-    padding: 22px;
-    border-radius: 15px;
-    border: 1px solid #1b455f;
-}
-
-/* FOOTER */
-.nf-footer {
-    text-align: center;
-    color: #66829d;
-    font-size: 12px;
-    padding: 30px 0 5px;
-}
-
-/* MOBILE */
-@media (max-width: 768px) {
-    .main-title {
-        font-size: 27px;
-    }
-
-    .nf-hero h1 {
-        font-size: 24px;
-    }
-
-    .nf-kpi-value {
-        font-size: 23px;
-    }
+/* Buttons */
+.stButton button,
+.stFormSubmitButton button {
+    background: #1676a8;
+    color: white;
+    border-radius: 8px;
+    border: none;
 }
 
 </style>
@@ -347,125 +213,96 @@ with st.sidebar:
 
 # ---------------- DASHBOARD: NEON FLIGHT ----------------
 
+
+# ---------------- DASHBOARD ----------------
+
 if page == "🏠 Dashboard":
 
-    # HEADER
+    # Header
     st.markdown("""
-    <div class="main-title">
-        ✈ AIRLINE INTELLIGENCE
-    </div>
-    <div class="subtitle">
-        AI-POWERED PASSENGER EXPERIENCE ANALYTICS PLATFORM
+    <div class="dash-title">✈ Airline Analytics Dashboard</div>
+    <div class="dash-subtitle">
+        Passenger Satisfaction Prediction & Analytics
     </div>
     """, unsafe_allow_html=True)
 
-
-    # HERO SECTION
+    # Welcome section
     st.markdown("""
-    <div class="nf-hero">
-        <div class="nf-tag">WELCOME TO THE FUTURE OF AVIATION</div>
-
-        <h1>Passenger Satisfaction Analytics</h1>
-
+    <div class="hero">
+        <h2>Welcome to Airline Intelligence</h2>
         <p>
-            Discover passenger experience insights and predict customer
-            satisfaction using Artificial Intelligence and Machine Learning.
-            Turn airline data into meaningful business decisions.
+            Understand passenger experiences, analyze airline
+            service quality and predict passenger satisfaction
+            using Machine Learning.
         </p>
     </div>
     """, unsafe_allow_html=True)
 
-
-    # KPI CARDS
+    # KPI cards
     c1, c2, c3 = st.columns(3)
 
     with c1:
         st.markdown("""
-        <div class="nf-kpi">
-            <div class="nf-kpi-label">TOTAL PASSENGERS</div>
-            <div class="nf-kpi-value">129,880</div>
-            <div class="nf-kpi-caption">Passenger records analyzed</div>
+        <div class="kpi">
+            <div class="kpi-label">TOTAL PASSENGERS</div>
+            <div class="kpi-value">129,880</div>
         </div>
         """, unsafe_allow_html=True)
 
     with c2:
         st.markdown("""
-        <div class="nf-kpi">
-            <div class="nf-kpi-label">INPUT FEATURES</div>
-            <div class="nf-kpi-value">23</div>
-            <div class="nf-kpi-caption">Passenger data variables</div>
+        <div class="kpi">
+            <div class="kpi-label">INPUT FEATURES</div>
+            <div class="kpi-value">23</div>
         </div>
         """, unsafe_allow_html=True)
 
     with c3:
         st.markdown("""
-        <div class="nf-kpi">
-            <div class="nf-kpi-label">PROBLEM TYPE</div>
-            <div class="nf-kpi-value">AI / ML</div>
-            <div class="nf-kpi-caption">Binary classification</div>
+        <div class="kpi">
+            <div class="kpi-label">ML ALGORITHM</div>
+            <div class="kpi-value">XGBoost</div>
         </div>
         """, unsafe_allow_html=True)
 
+    # Project information
+    st.markdown(
+        '<div class="section-heading">Project Overview</div>',
+        unsafe_allow_html=True
+    )
 
-    # PROJECT INFORMATION
-    col1, col2 = st.columns(2)
+    c1, c2 = st.columns(2)
 
-    with col1:
+    with c1:
         st.markdown("""
-        <div class="nf-card">
-            <h3>🚀 About This Project</h3>
+        <div class="info-card">
+            <h3>About the Project</h3>
             <p>
-                This application analyzes airline passenger experiences
-                and predicts whether passengers are satisfied or
-                neutral/dissatisfied.
-                <br><br>
-                It uses passenger information, flight details and
-                airline service ratings to generate predictions.
+                This project predicts airline passenger satisfaction
+                based on passenger demographics, flight information
+                and airline service ratings.
             </p>
         </div>
         """, unsafe_allow_html=True)
 
-    with col2:
+    with c2:
         st.markdown("""
-        <div class="nf-card">
-            <h3>🧠 Machine Learning Engine</h3>
-
-            <div class="nf-model">XGBOOST CLASSIFIER</div>
-
+        <div class="info-card">
+            <h3>Machine Learning Model</h3>
             <p>
-                The XGBoost algorithm identifies patterns from
-                passenger data and predicts satisfaction categories.
-                <br><br>
-                <b style="color:#00e5ff;">Objective:</b>
-                Help airlines understand passenger experiences
-                and improve service quality.
+                An XGBoost classification model identifies patterns
+                in passenger data and predicts whether a passenger
+                is satisfied or neutral/dissatisfied.
             </p>
         </div>
         """, unsafe_allow_html=True)
 
+    # Satisfaction distribution
+    st.markdown(
+        '<div class="section-heading">Passenger Satisfaction Distribution</div>',
+        unsafe_allow_html=True
+    )
 
-    # PLATFORM GUIDE
-    st.markdown("""
-    <div class="nf-card">
-        <h3>⚡ Explore the Platform</h3>
-
-        <p>
-            <b style="color:#00e5ff;">01 &nbsp; Dashboard</b><br>
-            Explore project information and passenger distribution.
-            <br><br>
-
-            <b style="color:#00e5ff;">02 &nbsp; Predict Satisfaction</b><br>
-            Enter passenger details and generate a machine learning prediction.
-            <br><br>
-
-            <b style="color:#00e5ff;">03 &nbsp; About Project</b><br>
-            Understand the dataset, business problem and machine learning approach.
-        </p>
-    </div>
-    """, unsafe_allow_html=True)
-
-
-    # PASSENGER SATISFACTION DISTRIBUTION
     satisfaction_data = pd.DataFrame({
         "Satisfaction": [
             "Neutral or Dissatisfied",
@@ -474,59 +311,32 @@ if page == "🏠 Dashboard":
         "Passengers": [73452, 56428]
     })
 
-    total_passengers = satisfaction_data["Passengers"].sum()
+    col1, col2 = st.columns([1.5, 1])
 
-    neutral_count = satisfaction_data["Passengers"].iloc[0]
-    satisfied_count = satisfaction_data["Passengers"].iloc[1]
+    with col1:
+        st.bar_chart(
+            satisfaction_data.set_index("Satisfaction"),
+            color="#2584b8"
+        )
 
-    neutral_percentage = neutral_count / total_passengers * 100
-    satisfied_percentage = satisfied_count / total_passengers * 100
-
-    st.markdown(f"""
-    <div class="nf-distribution">
-
-        <h3>📊 Passenger Satisfaction Distribution</h3>
-
-        <p>
-            Distribution of passenger satisfaction categories
-            across the dataset.
-        </p>
-
-        <div class="nf-bar-label">
-            <span>Neutral or Dissatisfied</span>
-            <span>{neutral_percentage:.2f}% &nbsp; | &nbsp; {neutral_count:,}</span>
+    with col2:
+        st.markdown("""
+        <div class="info-card">
+            <h3>Dataset Summary</h3>
+            <p>
+                <b>Neutral or Dissatisfied:</b> 73,452<br><br>
+                <b>Satisfied:</b> 56,428<br><br>
+                <b>Total:</b> 129,880
+            </p>
         </div>
+        """, unsafe_allow_html=True)
 
-        <div class="nf-bar-track">
-            <div class="nf-bar-neutral"
-                 style="width:{neutral_percentage:.2f}%;">
-            </div>
-        </div>
-
-        <div class="nf-bar-label">
-            <span>Satisfied</span>
-            <span>{satisfied_percentage:.2f}% &nbsp; | &nbsp; {satisfied_count:,}</span>
-        </div>
-
-        <div class="nf-bar-track">
-            <div class="nf-bar-satisfied"
-                 style="width:{satisfied_percentage:.2f}%;">
-            </div>
-        </div>
-
-    </div>
-    """, unsafe_allow_html=True)
-
-
-    # FOOTER
+    # Footer
     st.markdown("""
-    <div class="nf-footer">
-        AIRLINE INTELLIGENCE PLATFORM | POWERED BY XGBOOST
+    <div class="dash-footer">
+        Airline Passenger Satisfaction Prediction | Machine Learning Project
     </div>
     """, unsafe_allow_html=True)
-
-
-# ---------------- PREDICTION PAGE ----------------
 
 
 
