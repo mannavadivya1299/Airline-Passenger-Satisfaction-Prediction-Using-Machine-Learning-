@@ -32,12 +32,6 @@ threshold = saved_artifact["threshold"]
 
 # ---------------- CUSTOM CSS ----------------
 
-
-
-
-
-# ---------------- CUSTOM CSS: MINIMAL AVIATION ----------------
-
 st.markdown("""
 <style>
 
@@ -204,14 +198,6 @@ with st.sidebar:
     st.divider()
 
     st.caption("Airline Passenger Satisfaction Prediction")
-
-
-# ---------------- DASHBOARD ----------------
-
-
-
-
-# ---------------- DASHBOARD: NEON FLIGHT ----------------
 
 
 # ---------------- DASHBOARD ----------------
