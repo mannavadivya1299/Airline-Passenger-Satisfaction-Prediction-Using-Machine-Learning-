@@ -1,5 +1,4 @@
 
-
 import streamlit as st
 import pandas as pd
 import joblib
@@ -15,9 +14,6 @@ st.set_page_config(
 
 # ---------------- LOAD MODEL ----------------
 
-from pathlib import Path
-import joblib
-
 BASE_DIR = Path(__file__).resolve().parent
 
 MODEL_PATH = BASE_DIR / "Airline Passenger Satisfaction Model.pkl"
@@ -29,6 +25,13 @@ saved_artifact = joblib.load(MODEL_PATH)
 
 model = saved_artifact["model"]
 threshold = saved_artifact["threshold"]
+
+
+# ---------------- NAVIGATION FUNCTION ----------------
+
+def open_prediction_page():
+    st.session_state["navigation"] = "🔍 Predict Satisfaction"
+
 
 # ---------------- CUSTOM CSS ----------------
 
@@ -165,9 +168,14 @@ div[data-testid="stMetricValue"] {
     border: none;
 }
 
+.stButton button:hover,
+.stFormSubmitButton button:hover {
+    background: #125b82;
+    color: white;
+}
+
 </style>
 """, unsafe_allow_html=True)
-
 
 
 # ---------------- SIDEBAR ----------------
@@ -186,7 +194,8 @@ with st.sidebar:
             "🏠 Dashboard",
             "🔍 Predict Satisfaction",
             "ℹ️ About Project"
-        ]
+        ],
+        key="navigation"
     )
 
     st.divider()
@@ -284,7 +293,36 @@ if page == "🏠 Dashboard":
         </div>
         """, unsafe_allow_html=True)
 
-    # Satisfaction distribution
+    # ---------------- PREDICTION NAVIGATION LINK ----------------
+
+    st.markdown("""
+    <div style="
+        background: linear-gradient(100deg, #e8f4ff, #f0edff);
+        padding: 22px;
+        border-radius: 12px;
+        margin-top: 25px;
+        margin-bottom: 20px;
+        border: 1px solid #cbdfff;
+    ">
+        <h3 style="color: #2455a4;">
+            Ready to Predict Passenger Satisfaction?
+        </h3>
+        <p style="color: #52647a;">
+            Enter passenger details and discover the predicted
+            satisfaction category using our XGBoost model.
+        </p>
+    </div>
+    """, unsafe_allow_html=True)
+
+    st.button(
+        "🔗 Click Here to Predict Satisfaction",
+        key="dashboard_predict",
+        use_container_width=True,
+        on_click=open_prediction_page
+    )
+
+    # ---------------- SATISFACTION DISTRIBUTION ----------------
+
     st.markdown(
         '<div class="section-heading">Passenger Satisfaction Distribution</div>',
         unsafe_allow_html=True
@@ -324,7 +362,6 @@ if page == "🏠 Dashboard":
         Airline Passenger Satisfaction Prediction | Machine Learning Project
     </div>
     """, unsafe_allow_html=True)
-
 
 
 # ---------------- PREDICTION PAGE ----------------
