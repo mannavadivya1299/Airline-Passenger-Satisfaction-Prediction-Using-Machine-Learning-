@@ -32,137 +32,185 @@ threshold = saved_artifact["threshold"]
 
 # ---------------- CUSTOM CSS ----------------
 
+
+# ---------------- BRIGHT AVIATION CSS ----------------
+
 st.markdown("""
 <style>
 
+/* MAIN BACKGROUND */
 .stApp {
-    background-color: #f4f7fb;
-    color: #1e293b;
+    background: linear-gradient(135deg, #f0f8ff, #f8f4ff);
+    color: #24324b;
 }
 
 .block-container {
-    max-width: 1400px;
+    max-width: 1450px;
     padding-top: 2rem;
+    padding-bottom: 3rem;
 }
 
-/* Sidebar */
+/* SIDEBAR */
 section[data-testid="stSidebar"] {
-    background-color: #102a43;
+    background: linear-gradient(180deg, #1769aa, #5744b8);
 }
 
 section[data-testid="stSidebar"] * {
-    color: #ffffff !important;
+    color: white !important;
 }
 
-/* Headings */
-.dash-title {
-    font-size: 34px;
+/* MAIN HEADING */
+.bright-title {
+    color: #173b70;
+    font-size: 36px;
     font-weight: 800;
-    color: #12304a;
+    letter-spacing: 0.3px;
 }
 
-.dash-subtitle {
+.bright-subtitle {
+    color: #7184a4;
     font-size: 15px;
-    color: #718096;
     margin-bottom: 25px;
 }
 
-/* Hero */
-.hero {
-    background: linear-gradient(110deg, #123b5d, #1976a5);
-    padding: 30px;
-    border-radius: 15px;
+/* HERO CARD */
+.bright-hero {
+    background: linear-gradient(110deg, #168de2, #6556d9);
+    border-radius: 20px;
+    padding: 32px;
+    margin: 22px 0;
+    box-shadow: 0 8px 25px rgba(67, 91, 190, 0.18);
+}
+
+.bright-hero h2 {
     color: white;
-    margin: 20px 0;
-}
-
-.hero h2 {
-    color: white;
-    font-size: 27px;
-}
-
-.hero p {
-    color: #e3f2fd;
-    line-height: 1.7;
-}
-
-/* KPI */
-.kpi {
-    background: white;
-    padding: 22px;
-    border-radius: 12px;
-    border: 1px solid #e3eaf2;
-    box-shadow: 0 3px 12px rgba(20,50,80,0.05);
-}
-
-.kpi-label {
-    color: #718096;
-    font-size: 13px;
-}
-
-.kpi-value {
-    color: #1676a8;
-    font-size: 28px;
+    font-size: 30px;
     font-weight: 800;
-    margin-top: 10px;
 }
 
-/* Information cards */
-.info-card {
+.bright-hero p {
+    color: #eef7ff;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* KPI CARDS */
+.bright-kpi {
     background: white;
-    padding: 24px;
-    border-radius: 12px;
-    border: 1px solid #e3eaf2;
+    border-radius: 17px;
+    padding: 23px;
+    border: 1px solid #e1eaff;
+    box-shadow: 0 5px 18px rgba(64, 99, 160, 0.10);
+    min-height: 135px;
+}
+
+.bright-kpi-label {
+    color: #7a8ba8;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.bright-kpi-value {
+    color: #2678d5;
+    font-size: 29px;
+    font-weight: 800;
+    margin-top: 12px;
+}
+
+/* CONTENT CARDS */
+.bright-card {
+    background: white;
+    border-radius: 17px;
+    padding: 25px;
+    border: 1px solid #e5e9ff;
+    box-shadow: 0 5px 18px rgba(64, 99, 160, 0.08);
     min-height: 190px;
     margin-top: 20px;
 }
 
-.info-card h3 {
-    color: #1676a8;
-    font-size: 19px;
+.bright-card h3 {
+    color: #5548bd;
+    font-size: 20px;
+    font-weight: 750;
 }
 
-.info-card p {
-    color: #64748b;
-    line-height: 1.8;
+.bright-card p {
+    color: #65738b;
     font-size: 14px;
+    line-height: 1.8;
 }
 
-/* Section */
-.section-heading {
-    color: #12304a;
-    font-size: 22px;
-    font-weight: 700;
-    margin: 25px 0 12px;
+/* SECTION HEADINGS */
+.bright-section {
+    color: #244d86;
+    font-size: 23px;
+    font-weight: 800;
+    margin-top: 28px;
+    margin-bottom: 10px;
 }
 
-/* Footer */
-.dash-footer {
-    text-align: center;
-    color: #94a3b8;
-    font-size: 12px;
-    padding: 25px;
-}
-
-/* Metrics */
+/* METRICS */
 div[data-testid="stMetric"] {
     background: white;
-    border: 1px solid #e3eaf2;
-    border-radius: 12px;
+    border: 1px solid #e2eaff;
+    border-radius: 14px;
     padding: 18px;
+    box-shadow: 0 4px 15px rgba(64, 99, 160, 0.08);
 }
 
 div[data-testid="stMetricValue"] {
-    color: #1676a8 !important;
+    color: #2678d5 !important;
 }
 
-/* Buttons */
+/* INPUT FIELDS */
+.stNumberInput input {
+    background-color: white !important;
+    color: #24324b !important;
+}
+
+.stSelectbox div[data-baseweb="select"] {
+    background-color: white;
+}
+
+/* BUTTONS */
 .stButton button,
 .stFormSubmitButton button {
-    background: #1676a8;
-    color: white;
-    border-radius: 8px;
+    background: linear-gradient(90deg, #2678d5, #6954d9);
+    color: white !important;
     border: none;
+    border-radius: 9px;
+    font-weight: 700;
+    padding: 10px 18px;
+}
+
+.stButton button:hover,
+.stFormSubmitButton button:hover {
+    box-shadow: 0 5px 15px rgba(85, 80, 200, 0.3);
+}
+
+/* FORMS */
+div[data-testid="stForm"] {
+    background: white;
+    border: 1px solid #e3eaff;
+    border-radius: 15px;
+    padding: 22px;
+}
+
+/* PREDICTION SECTION TITLES */
+.section-title {
+    color: #5548bd !important;
+    font-size: 22px;
+    font-weight: 750;
+    border-bottom: 1px solid #dce5ff;
+    padding: 10px 0;
+}
+
+/* FOOTER */
+.bright-footer {
+    text-align: center;
+    color: #91a0b8;
+    font-size: 12px;
+    padding: 30px;
 }
 
 </style>
