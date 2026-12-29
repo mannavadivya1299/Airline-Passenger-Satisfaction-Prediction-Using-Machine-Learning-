@@ -149,52 +149,114 @@ with st.sidebar:
 
 # ---------------- DASHBOARD ----------------
 
+
 if page == "🏠 Dashboard":
 
-    st.markdown(
-        '<div class="main-title">Airline Passenger Satisfaction Dashboard</div>',
-        unsafe_allow_html=True
-    )
-
-    st.markdown(
-        '<div class="subtitle">Predict passenger satisfaction using Machine Learning.</div>',
-        unsafe_allow_html=True
-    )
+    # Main heading
+    st.markdown("""
+        <div class="dashboard-header">
+            <div class="header-tag">✈ AIRLINE INTELLIGENCE PLATFORM</div>
+            <h1>Passenger Satisfaction Analytics</h1>
+            <p>Discover insights. Understand passengers. Predict satisfaction.</p>
+        </div>
+    """, unsafe_allow_html=True)
 
     st.write("")
 
+    # KPI Cards
     c1, c2, c3 = st.columns(3)
 
-    c1.metric("Dataset Records", "129,880")
-    c2.metric("Input Features", "23")
-    c3.metric("Problem Type", "Classification")
+    with c1:
+        st.markdown("""
+            <div class="kpi-card cyan">
+                <div class="kpi-icon">✈</div>
+                <p>DATASET RECORDS</p>
+                <h2>129,880</h2>
+                <span>Total passenger observations</span>
+            </div>
+        """, unsafe_allow_html=True)
 
+    with c2:
+        st.markdown("""
+            <div class="kpi-card purple">
+                <div class="kpi-icon">◈</div>
+                <p>INPUT FEATURES</p>
+                <h2>23</h2>
+                <span>Passenger and flight attributes</span>
+            </div>
+        """, unsafe_allow_html=True)
+
+    with c3:
+        st.markdown("""
+            <div class="kpi-card orange">
+                <div class="kpi-icon">◎</div>
+                <p>PROBLEM TYPE</p>
+                <h2>Classification</h2>
+                <span>Supervised Machine Learning</span>
+            </div>
+        """, unsafe_allow_html=True)
+
+    st.write("")
     st.divider()
 
-    st.markdown("### Welcome to Airline AI")
+    # Welcome Section
+    left, right = st.columns([1.5, 1])
 
-    st.markdown("""
-    This application uses a trained Machine Learning model
-    to predict airline passenger satisfaction.
+    with left:
+        st.markdown("""
+            <div class="welcome-card">
+                <span class="welcome-label">WELCOME ABOARD</span>
+                <h2>Welcome to Airline AI</h2>
+                <p>
+                This intelligent application uses a trained
+                XGBoost Machine Learning model to predict
+                airline passenger satisfaction.
+                </p>
+                <h4>What can you explore?</h4>
+                <ul>
+                    <li>Enter passenger information.</li>
+                    <li>Explore travel and flight details.</li>
+                    <li>Evaluate airline service ratings.</li>
+                    <li>Predict passenger satisfaction.</li>
+                    <li>View predicted satisfaction probability.</li>
+                </ul>
+            </div>
+        """, unsafe_allow_html=True)
 
-    **What can you do here?**
+    with right:
+        st.markdown("""
+            <div class="model-card">
+                <div class="model-icon">✦</div>
+                <p>POWERED BY</p>
+                <h2>XGBoost</h2>
+                <div class="model-line"></div>
+                <h4>Machine Learning Engine</h4>
+                <p>
+                Intelligent classification to understand
+                passenger experience and satisfaction.
+                </p>
+                <span class="model-status">● MODEL INTEGRATED</span>
+            </div>
+        """, unsafe_allow_html=True)
 
-    - Enter passenger information.
-    - Provide travel and flight details.
-    - Enter airline service ratings.
-    - Predict passenger satisfaction.
-    - View the predicted satisfaction probability.
-    """)
+    st.write("")
 
     st.info(
-        "Go to Satisfaction Prediction from the sidebar "
-        "to analyse a passenger."
+        "Navigate to Satisfaction Prediction from the sidebar "
+        "to analyse an individual passenger."
     )
 
     st.divider()
 
-    st.markdown("### Passenger Satisfaction Distribution")
-    
+    # Satisfaction Distribution
+    st.markdown("""
+        <div class="distribution-heading">
+            <span>DATA INSIGHTS</span>
+            <h2>Passenger Satisfaction Distribution</h2>
+            <p>Understanding the satisfaction pattern across all passengers.</p>
+        </div>
+    """, unsafe_allow_html=True)
+
     satisfaction_data = pd.DataFrame({
         "Satisfaction": [
             "Neutral or Dissatisfied",
@@ -202,10 +264,38 @@ if page == "🏠 Dashboard":
         ],
         "Passengers": [73452, 56428]
     })
-    
+
+    # Distribution percentages
+    total = satisfaction_data["Passengers"].sum()
+
+    col1, col2 = st.columns(2)
+
+    with col1:
+        st.markdown("""
+            <div class="distribution-card dissatisfied">
+                <p>NEUTRAL OR DISSATISFIED</p>
+                <h2>73,452</h2>
+                <span>56.55% of passengers</span>
+            </div>
+        """, unsafe_allow_html=True)
+
+    with col2:
+        st.markdown("""
+            <div class="distribution-card satisfied">
+                <p>SATISFIED</p>
+                <h2>56,428</h2>
+                <span>43.45% of passengers</span>
+            </div>
+        """, unsafe_allow_html=True)
+
+    st.write("")
+
     st.bar_chart(
-        satisfaction_data.set_index("Satisfaction")
+        satisfaction_data.set_index("Satisfaction"),
+        color="#27D9C2",
+        horizontal=True
     )
+
 
 
 # ---------------- PREDICTION PAGE ----------------
